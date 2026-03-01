@@ -1,0 +1,1 @@
+ALTER TABLE "user" ADD COLUMN "profileImage" text DEFAULT 'https://avatar.iran.liara.run/public';

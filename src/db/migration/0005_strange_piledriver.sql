@@ -1,0 +1,1 @@
+ALTER TABLE "userChat" RENAME COLUMN "fileReference" TO "filesReference";

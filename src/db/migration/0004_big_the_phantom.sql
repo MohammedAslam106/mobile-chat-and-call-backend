@@ -1,0 +1,2 @@
+ALTER TABLE "userChat" ADD COLUMN "userId" uuid NOT NULL;--> statement-breakpoint
+ALTER TABLE "userChat" ADD CONSTRAINT "userChat_userId_user_id_fk" FOREIGN KEY ("userId") REFERENCES "public"."user"("id") ON DELETE no action ON UPDATE no action;
